@@ -13,4 +13,4 @@ MCP servers and gateways, agent policy and audit, developer tooling.
 
 **Elsewhere**
 
-[souravpadhi.com](https://souravpadhi.com) · [X / Twitter](https://twitter.com/heysourv)
+[heysouravv.github.io](https://heysouravv.github.io) · [X / Twitter](https://twitter.com/heysourv)
